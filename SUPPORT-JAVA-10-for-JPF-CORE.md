@@ -190,5 +190,17 @@ To access caller information, StackWalking API is used instead of the non-standa
 [66]: https://github.com/javapathfinder/jpf-core/pull/66
 [80]: https://github.com/javapathfinder/jpf-core/pull/80
 
+
+[24]: https://github.com/javapathfinder/jpf-core/pull/24
+[83]: https://github.com/javapathfinder/jpf-core/pull/83
+[23]: https://github.com/javapathfinder/jpf-core/pull/23
+[26]: https://github.com/javapathfinder/jpf-core/pull/26
+[36]: https://github.com/javapathfinder/jpf-core/pull/36
+[4]: https://github.com/javapathfinder/jpf-core/pull/4
+[92]: https://github.com/javapathfinder/jpf-core/pull/92
+[40]: https://github.com/javapathfinder/jpf-core/pull/83
+[86]: https://github.com/javapathfinder/jpf-core/pull/23
+[63]: https://github.com/javapathfinder/jpf-core/pull/26
+
 [1ccefdf]: https://github.com/javapathfinder/jpf-core/commit/1ccefdfd9eeecb9a093ed21b600534ca0f95679a
 [880b4ca]: https://github.com/javapathfinder/jpf-core/commit/880b4cad0809b51036e77c49115823ac73432640#diff-2cccd7bf48b7a9cc113ff564acd802a8
