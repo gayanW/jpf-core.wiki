@@ -2,7 +2,7 @@ JPF-CORE currently builds and runs on Java 8. In this work, we introduced partia
 
 ## Compiling MJI model classes
 
-Split packages are not allowed since Java 9's Project Jigsaw (packages having the same name exist in different modules). So in order to compile a model class we need to patch them. But since we had sources for multiple modules in the same tree in src/classes, we first separated them into directories based on their respective modules, for ease of compilation.
+Split packages are not allowed since Java 9's Project Jigsaw (packages having the same name exist in different modules). So in order to compile a model class we need to patch them. But since we had sources for multiple modules in the same tree in [src/classes][classes-dir], we first separated them into directories based on their respective modules, for ease of compilation.
 
 The new directory structure looks like the following:
 ```
@@ -159,6 +159,18 @@ To access caller information, StackWalking API is used instead of the non-standa
 | Override hashCode where equals are overridden                               | [#86][86]                     | 
 | Other                                                                       | [#63][63]                     | 
 
+## Currently unsupported features
+
+JPF is yet to support indified String concatenation which was introduced in JEP 280. It will fail to handle invokedynamic calls to methods in StringConcatFactory which are typically used as bootstrap methods for invokedynamic call sites to support the string concatenation.
+
+Issue: [#53][issue-53] VMClassInfo$Initializer.setBootstrapMethod ArrayIndexOutOfBoundsException  [Work-in-progress]
+
+| Summary                                                                     | PR(s)                         |
+| --------------------------------------------------------------------------- |:-----------------------------:|
+| Add a new constructor BootstrapMethodInfo(enclosingClass, cpArgs            | [#101][101]                   | 
+
+[classes-dir]: https://github.com/javapathfinder/jpf-core/tree/c81801bd98c485b9bbe5cd0e711ac0bf242b100b/src/classes
+
 [28]: https://github.com/javapathfinder/jpf-core/pull/39
 [39]: https://github.com/javapathfinder/jpf-core/pull/39
 [119]: https://github.com/javapathfinder/jpf-core/pull/119
@@ -190,7 +202,6 @@ To access caller information, StackWalking API is used instead of the non-standa
 [66]: https://github.com/javapathfinder/jpf-core/pull/66
 [80]: https://github.com/javapathfinder/jpf-core/pull/80
 
-
 [24]: https://github.com/javapathfinder/jpf-core/pull/24
 [83]: https://github.com/javapathfinder/jpf-core/pull/83
 [23]: https://github.com/javapathfinder/jpf-core/pull/23
@@ -201,6 +212,9 @@ To access caller information, StackWalking API is used instead of the non-standa
 [40]: https://github.com/javapathfinder/jpf-core/pull/83
 [86]: https://github.com/javapathfinder/jpf-core/pull/23
 [63]: https://github.com/javapathfinder/jpf-core/pull/26
+
+[101]: https://github.com/javapathfinder/jpf-core/pull/101
+[issue-53]: https://github.com/javapathfinder/jpf-core/issues/53
 
 [1ccefdf]: https://github.com/javapathfinder/jpf-core/commit/1ccefdfd9eeecb9a093ed21b600534ca0f95679a
 [880b4ca]: https://github.com/javapathfinder/jpf-core/commit/880b4cad0809b51036e77c49115823ac73432640#diff-2cccd7bf48b7a9cc113ff564acd802a8
