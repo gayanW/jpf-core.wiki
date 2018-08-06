@@ -33,7 +33,7 @@ javac --patch-module java.base=src/classes/modules/java.base
 | Changes made to be able to successfully compile MJI model classes     | [#28][28]     |
 
 
-## Update MJI model class for java.lang.String to comply with JEP 254
+## Update model class for java.lang.String to comply with JEP 254
 
 String model class is modified, to follow a structure similar to the standard String class in JDK 9 and later which uses a byte array plus an encoding-flag instead of UTF-16 char array to represent the String.
 
